@@ -89,7 +89,7 @@ export function AssetTrackersPage({
                   className="w-full pl-4 pr-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#87B812]"
                 />
               </div>
-            </div>
+              </div>
             <div className="overflow-y-auto h-[calc(100%-73px)]">
               <AssetList 
                 assets={assets}
